@@ -12,7 +12,7 @@ POPサーバー pop16.gmoserver.jp<p>
 <p>
 
 ### [手順7] 送信者名は次に統一する。<p>
-自分の氏名（Dobokuru）<p>
+姓 名（Dobokuru）<p>
 <p>
 
 ### [手順8] SMATサーバーの設定は以下の通りに行う。<p>
