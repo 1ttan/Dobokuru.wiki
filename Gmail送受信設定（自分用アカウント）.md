@@ -20,7 +20,7 @@ https://help.onamae.com/app/answers/detail/a_id/14580<p>
 
 
 ### [手順9] 確認コードの確認は、以下のURLにアクセスして確認する。<p>
-https://webmail16.rentalserver.jp/webmail.php<p>
+https://webmail22.rentalserver.jp/webmail.php<p>
 ユーザー名 ※手順5と同じ※<p>
 パスワード ※手順5と同じ※<p>
 <p>
