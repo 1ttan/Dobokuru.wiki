@@ -21,7 +21,7 @@ support@（問い合わせ等のCS用アカウント）：◯◯カスタマサ�
 <p>
 
 ### [手順9] 確認コードの確認は、以下のURLにアクセスして確認する。<p>
-https://webmail16.rentalserver.jp/webmail.php<p>
+https://webmail22.rentalserver.jp/webmail.php<p>
 ユーザー名：info@ドメイン名<p>
 パスワード：※手順5と同じ※<p>
 <p>
